@@ -23,7 +23,7 @@ We bring AI research and chip engineering together to build agentic workflows fo
 
 ## Research · 研究成果
 
-- **[From Netlist to Schematic (GUARD)](https://arxiv.org/abs/2612.40264v1)** · 2026-12-24 — A circuit design kit that converts analog netlists into schematics and checks their connectivity and geometry. [Try Netlist2sch](https://netlist2sch.nova-silicon.com).
-- **[AnalogLayoutWorld](https://arxiv.org/abs/2611.16991)** · 2026-11-12 — A benchmark for agentic analog layout design with independent physical, electrical, and layout-quality evaluation. Evaluation code is coming soon.
+- **[From Netlist to Schematic (GUARD)](https://arxiv.org/abs/2612.40264v1)** · 2026-12-24 — A circuit design kit that converts analog netlists into schematics and checks their connectivity and geometry. [Netlist2sch](https://netlist2sch.nova-silicon.com).
+- **[AnalogLayoutWorld](https://arxiv.org/abs/2611.16991)** · 2026-11-12 — A benchmark for agentic analog layout design with independent physical, electrical, and layout-quality evaluation. [Evaluation code](https://github.com/Nova-Silicon/AnalogLayoutWorld).
 - **[Industrial Chip Floorplanning](https://arxiv.org/abs/2611.12048)** · 2026-11-09 — A framework and empirical study of AI agents for industrial-level chip floorplanning.
 - **[Agent-Orchestration in Autonomous Chip Design](https://arxiv.org/abs/2608.14035)** · 2026-08-14 — Perspectives and methodology for coordinating agents in chip design.
